@@ -5,6 +5,8 @@ use anchor_spl::{
     token::{Mint, Token, TokenAccount},
 };
 
+/// Creates a new liquidity pool for a token.
+/// This initializes the bonding curve pool structure.
 pub fn create_pool(ctx: Context<CreateLiquidityPool>) -> Result<()> {
     let pool = &mut ctx.accounts.pool;
 

@@ -1,6 +1,8 @@
 use crate::{errors::CustomError, state::*};
 use anchor_lang::prelude::*;
 
+/// Initializes the global bonding curve configuration.
+/// Sets the protocol fee percentage (0-100).
 pub fn initialize(
     ctx: Context<InitializeCurveConfiguration>,
     fees: f64,

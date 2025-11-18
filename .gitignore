@@ -1,8 +1,47 @@
-
-.anchor
-.DS_Store
-target
+# Rust
+target/
 **/*.rs.bk
-node_modules
-test-ledger
-.yarn
+Cargo.lock
+
+# IDL
+target/idl/
+target/types/
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+.anchor/
+test-ledger/
+
+# Keys (keep structure but ignore actual keys)
+keys/*.json
+!keys/.gitkeep
+id.json
+
+# Build artifacts
+*.so

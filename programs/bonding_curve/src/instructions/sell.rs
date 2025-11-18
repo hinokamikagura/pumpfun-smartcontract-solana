@@ -6,6 +6,8 @@ use anchor_spl::{
 
 use crate::state::{CurveConfiguration, LiquidityPool, LiquidityPoolAccount};
 
+/// Executes a sell order on the bonding curve.
+/// Users send tokens and receive SOL based on the bonding curve pricing formula.
 pub fn sell(ctx: Context<Sell>, amount: u64, bump: u8) -> Result<()> {
     let pool = &mut ctx.accounts.pool;
 
